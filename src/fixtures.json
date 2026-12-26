@@ -1,0 +1,26 @@
+{
+  "hello": {
+    "id": "hello",
+    "name": "hello.txt",
+    "type": "text/plain",
+    "size": 21,
+    "sha256": "47e0a4098b1ae3050539528b3bd1ee320402c774e9fda70ec14f6ee30a4170ef",
+    "marker": false
+  },
+  "config": {
+    "id": "config",
+    "name": "sample-config.json",
+    "type": "application/json",
+    "size": 31,
+    "sha256": "365bd35bad685f55f7f74629db9233fb5f9963fc4bdd0d92323df6f81c4f9e7c",
+    "marker": false
+  },
+  "marker": {
+    "id": "marker",
+    "name": "demo-marker.txt",
+    "type": "text/plain",
+    "size": 12,
+    "sha256": "5f4cd5abdc0cf673f66c8df5669f9ff2106b5f29dc01a06bcba2b6b0ad1d1014",
+    "marker": true
+  }
+}
