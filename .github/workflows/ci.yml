@@ -45,6 +45,11 @@ jobs:
       - name: Instalar navegadores de prueba
         run: npx playwright install --with-deps chromium firefox webkit
 
+      - name: Instalar herramientas del sistema que usan las pruebas
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends poppler-utils
+
       - name: Servir la compilación
         run: |
           npm run preview > "${{ runner.temp }}/server.log" 2>&1 &

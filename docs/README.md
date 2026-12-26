@@ -10,7 +10,7 @@ Este índice sigue el esquema de [Diátaxis](https://diataxis.fr/): explicación
 
 ## Decisiones de arquitectura (ADR)
 
-- [ADR 001 · ejemplos precalculados](adr/0001-informes-precalculados.md)
+- [ADR 0001 · ejemplos precalculados](adr/0001-informes-precalculados.md)
 - [ADR 0002: API privada con FastAPI y PostgreSQL, y plano público de solo lectura](adr/0002-api-de-solo-lectura-fastapi-postgresql.md)
 - [ADR 0003: Aislamiento del worker de análisis](adr/0003-aislamiento-del-worker-de-analisis.md)
 - [ADR 0004: Reglas YARA curadas y un informe que distingue hallazgo de veredicto](adr/0004-reglas-yara-curadas-y-hallazgo-no-veredicto.md)
