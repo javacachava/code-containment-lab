@@ -98,6 +98,6 @@ docs/            Arquitectura, hoja de ruta, ADR, especificación, QA, diseño y
 
 ## Licencia y créditos
 
-El código no tiene licencia de reutilización por ahora; se publica para su revisión. Las tipografías (Archivo e IBM Plex Mono, SIL OFL), jsPDF, React y Zod (MIT) y los iconos Lucide (ISC) conservan sus licencias; el detalle está en [docs/licenses.md](docs/licenses.md).
+El código y los textos propios se publican bajo licencia MIT (véase [LICENSE](LICENSE)). Las tipografías (Archivo e IBM Plex Mono, SIL OFL), jsPDF, React y Zod (MIT) y los iconos Lucide (ISC) conservan sus licencias; el detalle está en [docs/licenses.md](docs/licenses.md).
 
 Autoría: Oliver Ascencio · [oliverascencio.com](https://oliverascencio.com)
